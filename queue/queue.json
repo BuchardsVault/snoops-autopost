@@ -1397,7 +1397,13 @@
       "slot": 3,
       "vibe": "street wisdom",
       "text": "my grandma never sat at a card table in her life but she could read everybody in the room. she'd clock who was fake before they finished saying hello. listen to your old heads",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2126844393001005482",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2126844393001005482",
+      "posted_at": "2026-11-28T17:03:12-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-11-28-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-11-28-4",
