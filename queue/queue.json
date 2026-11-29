@@ -1411,7 +1411,13 @@
       "slot": 4,
       "vibe": "street wisdom",
       "text": "a real one tells you when you're about to make a bad bet. a fake one lets you push it all in just so they can say they saw it coming",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2126904790684712978",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2126904790684712978",
+      "posted_at": "2026-11-28T21:03:12-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-11-28-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
