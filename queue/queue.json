@@ -1426,6 +1426,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 446144987,
       "tiktok_roll": 22
+    },
+    {
+      "id": "2026-11-29-1",
+      "date": "2026-11-29",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "the people who stay aren't always the ones you bet the most on. sometimes it's the one you barely noticed at the table, still sitting there quietly when the lights come on",
+      "status": "queued"
+    },
+    {
+      "id": "2026-11-29-2",
+      "date": "2026-11-29",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "nobody remembers the years they spent waiting for their number. they only talk about the night it hit. that's why every success story sounds like luck and felt like forever",
+      "status": "queued"
+    },
+    {
+      "id": "2026-11-29-3",
+      "date": "2026-11-29",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "you don't notice your parents getting older. one day you look across the table and realize they've been playing slower so you could keep up. now it's your turn to wait for them",
+      "status": "queued"
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "most of life is just waiting for the ball to stop. you don't get to choose where it lands, only whether you were still paying attention when it did",
+      "status": "queued"
     }
   ]
 }
