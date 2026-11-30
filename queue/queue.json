@@ -1461,7 +1461,13 @@
       "slot": 3,
       "vibe": "calm philosophical",
       "text": "you don't notice your parents getting older. one day you look across the table and realize they've been playing slower so you could keep up. now it's your turn to wait for them",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2127206833613869153",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2127206833613869153",
+      "posted_at": "2026-11-29T17:03:25-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-11-29-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-11-29-4",
