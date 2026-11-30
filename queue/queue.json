@@ -1475,7 +1475,13 @@
       "slot": 4,
       "vibe": "calm philosophical",
       "text": "most of life is just waiting for the ball to stop. you don't get to choose where it lands, only whether you were still paying attention when it did",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2127267153141174712",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2127267153141174712",
+      "posted_at": "2026-11-29T21:03:06-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-11-29-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
