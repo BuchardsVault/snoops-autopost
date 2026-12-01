@@ -1525,7 +1525,13 @@
       "slot": 3,
       "vibe": "gambler",
       "text": "my dad always said the house wins. so i stopped playing in his house. built my own table, set my own odds, and now he's the one asking if there's a seat open",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2127569294812721661",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2127569294812721661",
+      "posted_at": "2026-11-30T17:03:42-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-11-30-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-11-30-4",
