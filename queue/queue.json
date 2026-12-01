@@ -1554,6 +1554,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 448922090,
       "tiktok_roll": 24
+    },
+    {
+      "id": "2026-12-01-1",
+      "date": "2026-12-01",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "told her i was all in and she said \"that's cute\" and went back to her phone. never been outplayed that fast by somebody who wasn't even looking at the table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-01-2",
+      "date": "2026-12-01",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "payday hits and by friday i'm counting change like a guy who just got walked out the casino. i didn't even place a bet. rent is the house",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-01-3",
+      "date": "2026-12-01",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "my family calls me the wild card. not because i'm unpredictable, because after 30 years nobody at the table can figure out what i'm worth",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-01-4",
+      "date": "2026-12-01",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "i finally learned when to walk away from a bad table. only cost me three exes, a gym membership, and a group chat that stopped answering",
+      "status": "queued"
     }
   ]
 }
