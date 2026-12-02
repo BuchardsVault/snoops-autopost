@@ -1690,6 +1690,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 450530533,
       "tiktok_roll": 25
+    },
+    {
+      "id": "2026-12-02-1",
+      "date": "2026-12-02",
+      "slot": 1,
+      "vibe": "gambler",
+      "text": "if you gotta ask where you stand, you already know the odds. i'm done reading mixed signals. either you're sitting at my table or you're just watching from the bar",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "slot": 2,
+      "vibe": "gambler",
+      "text": "i'd take less money on a bet i believe in over a raise at a job that bores me. boredom is just the slowest way to lose your whole stack",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-02-3",
+      "date": "2026-12-02",
+      "slot": 3,
+      "vibe": "gambler",
+      "text": "my family wanted a sure thing. i was never a sure thing. i was the long shot they kept a few chips on anyway, and i plan on paying every one of them back",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-02-4",
+      "date": "2026-12-02",
+      "slot": 4,
+      "vibe": "gambler",
+      "text": "double down on the people who doubled down on you. everybody else gets the table minimum",
+      "status": "queued"
     }
   ]
 }
