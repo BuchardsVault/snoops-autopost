@@ -1589,7 +1589,13 @@
       "slot": 3,
       "vibe": "dark humor",
       "text": "my family calls me the wild card. not because i'm unpredictable, because after 30 years nobody at the table can figure out what i'm worth",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2127931666371109047",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2127931666371109047",
+      "posted_at": "2026-12-01T17:03:38-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-01-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-01-4",
