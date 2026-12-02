@@ -1697,7 +1697,13 @@
       "slot": 1,
       "vibe": "gambler",
       "text": "if you gotta ask where you stand, you already know the odds. i'm done reading mixed signals. either you're sitting at my table or you're just watching from the bar",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2128157481549640029",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2128157481549640029",
+      "posted_at": "2026-12-02T08:00:57-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-02-1.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-02-2",
