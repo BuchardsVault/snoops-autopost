@@ -1633,10 +1633,12 @@
       "posted_at": "2026-12-01T08:03:49-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-01-1.jpg",
       "ig_status": "posted",
-      "tiktok_status": "pending",
+      "tiktok_status": "scheduled",
       "ig_roll": null,
       "ig_media_id": null,
-      "ig_note": "reconciled 2026-12-01: already on Instagram via unrecorded runs Nov 26-Dec 1"
+      "ig_note": "reconciled 2026-12-01: already on Instagram via unrecorded runs Nov 26-Dec 1",
+      "tiktok_metricool_id": 450530533,
+      "tiktok_roll": 25
     },
     {
       "id": "2026-12-01-2",
@@ -1650,10 +1652,12 @@
       "posted_at": "2026-12-01T12:03:06-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-01-2.jpg",
       "ig_status": "posted",
-      "tiktok_status": "pending",
+      "tiktok_status": "scheduled",
       "ig_roll": null,
       "ig_media_id": null,
-      "ig_note": "reconciled 2026-12-01: already on Instagram via unrecorded runs Nov 26-Dec 1"
+      "ig_note": "reconciled 2026-12-01: already on Instagram via unrecorded runs Nov 26-Dec 1",
+      "tiktok_metricool_id": 450530533,
+      "tiktok_roll": 25
     },
     {
       "id": "2026-12-01-3",
@@ -1667,7 +1671,9 @@
       "posted_at": "2026-12-01T17:03:38-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-01-3.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 450530533,
+      "tiktok_roll": 25
     },
     {
       "id": "2026-12-01-4",
@@ -1681,7 +1687,9 @@
       "posted_at": "2026-12-01T21:03:35-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-01-4.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 450530533,
+      "tiktok_roll": 25
     }
   ]
 }
