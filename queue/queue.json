@@ -1754,6 +1754,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 452082382,
       "tiktok_roll": 26
+    },
+    {
+      "id": "2026-12-03-1",
+      "date": "2026-12-03",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "my ex said she needed somebody more stable. ma'am i've been losing the exact same way for six years straight, nobody alive is more consistent than me",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "my boss said \"we're a family here.\" he's right. nobody gets paid what they're worth, everybody's tired, and there's always one guy at the table who never has to fold",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-03-3",
+      "date": "2026-12-03",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "family game night is the only table where everybody cheats, nobody admits it, and somehow i still owe my uncle 40 dollars from 2019",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-03-4",
+      "date": "2026-12-03",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "the only game i've ever won is overthinking. give me one \"k\" text and i'll play out 40 hands in my head, lose every one, and still be up at 3am asking for a rematch",
+      "status": "queued"
     }
   ]
 }
