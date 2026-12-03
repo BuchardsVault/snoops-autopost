@@ -1739,7 +1739,13 @@
       "slot": 4,
       "vibe": "gambler",
       "text": "double down on the people who doubled down on you. everybody else gets the table minimum",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2128354357817061860",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2128354357817061860",
+      "posted_at": "2026-12-02T21:03:16-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-02-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
