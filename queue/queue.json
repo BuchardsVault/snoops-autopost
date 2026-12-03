@@ -1775,7 +1775,13 @@
       "slot": 2,
       "vibe": "dark humor",
       "text": "my boss said \"we're a family here.\" he's right. nobody gets paid what they're worth, everybody's tired, and there's always one guy at the table who never has to fold",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2128580859292746023",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2128580859292746023",
+      "posted_at": "2026-12-03T12:03:18-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-03-2.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-03-3",
