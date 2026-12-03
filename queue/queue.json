@@ -1761,7 +1761,13 @@
       "slot": 1,
       "vibe": "dark humor",
       "text": "my ex said she needed somebody more stable. ma'am i've been losing the exact same way for six years straight, nobody alive is more consistent than me",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2128520612138414284",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2128520612138414284",
+      "posted_at": "2026-12-03T08:03:54-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-03-1.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-03-2",
