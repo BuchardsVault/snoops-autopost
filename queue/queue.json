@@ -1818,6 +1818,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 453659845,
       "tiktok_roll": 27
+    },
+    {
+      "id": "2026-12-04-1",
+      "date": "2026-12-04",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "i don't beg anybody to stay at the table. you want to cash out, cash out. i'll be right here, same seat, same calm, playing with whoever chose to stay",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-04-2",
+      "date": "2026-12-04",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "the boss had a bad week and made it everybody's problem. not my hand. i clocked in, did the work right, clocked out. you don't tilt just because the guy next to you is",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-04-3",
+      "date": "2026-12-04",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my family argues loud at every holiday table. i used to raise right back. now i just check, finish my plate, and let the pot go to whoever needs to win it that bad",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-04-4",
+      "date": "2026-12-04",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "lost the girl, lost the bet i was sure about, lost a whole week to my own head. still made my bed this morning. one bad night at the table doesn't get a vote on who i am tomorrow",
+      "status": "queued"
     }
   ]
 }
