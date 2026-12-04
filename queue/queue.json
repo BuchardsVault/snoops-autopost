@@ -1839,7 +1839,13 @@
       "slot": 2,
       "vibe": "stoic",
       "text": "the boss had a bad week and made it everybody's problem. not my hand. i clocked in, did the work right, clocked out. you don't tilt just because the guy next to you is",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2128943186395422947",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2128943186395422947",
+      "posted_at": "2026-12-04T12:03:04-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-04-2.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-04-3",
