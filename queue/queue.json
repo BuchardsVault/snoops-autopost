@@ -1903,7 +1903,13 @@
       "slot": 2,
       "vibe": "calm philosophical",
       "text": "nobody sees the hundred quiet hands you played before the one that paid. they call it overnight. you know it was a thousand slow nights at the same table",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2129305559233142846",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2129305559233142846",
+      "posted_at": "2026-12-05T12:03:00-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-05-2.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-05-3",
