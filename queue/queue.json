@@ -1882,6 +1882,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 455107495,
       "tiktok_roll": 28
+    },
+    {
+      "id": "2026-12-05-1",
+      "date": "2026-12-05",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "the people who loved you right were never a sure thing. they just kept showing up on nights the odds said leave. that's the only kind of luck worth thanking",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-05-2",
+      "date": "2026-12-05",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "nobody sees the hundred quiet hands you played before the one that paid. they call it overnight. you know it was a thousand slow nights at the same table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-05-3",
+      "date": "2026-12-05",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "years from now nobody at the family table will remember who won what hand. they'll remember who stayed late, who refilled the plates, who made it feel like home",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-05-4",
+      "date": "2026-12-05",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "most of life happens in the hands you didn't play. the call you didn't make, the door you didn't knock on. funny how the folds stay with you longer than the losses",
+      "status": "queued"
     }
   ]
 }
