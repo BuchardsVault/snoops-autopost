@@ -1946,6 +1946,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 456111322,
       "tiktok_roll": 29
+    },
+    {
+      "id": "2026-12-06-1",
+      "date": "2026-12-06",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "the loudest one about loyalty is usually watching the door. real ones don't announce it. they're who still picks up at 2am when you got nothing left to put in the pot",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-06-2",
+      "date": "2026-12-06",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "the money you flash is the money they start planning around. look broke, stay paid. nobody comes asking for a cut of a pot they never knew was there",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-06-3",
+      "date": "2026-12-06",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "blood can say it loves you and still deal from the bottom of the deck. family is whoever plays you straight, not whoever shares your last name. took me years to learn that hand",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-06-4",
+      "date": "2026-12-06",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "a snake don't change at the table, it just stops hiding once the pot gets big. if they cut corners on the small bets, believe them. the big hand only shows you faster",
+      "status": "queued"
     }
   ]
 }
