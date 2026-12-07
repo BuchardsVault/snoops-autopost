@@ -2010,6 +2010,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 457268684,
       "tiktok_roll": 30
+    },
+    {
+      "id": "2026-12-07-1",
+      "date": "2026-12-07",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "pay attention to who gets mad when you stop letting them play with your chips. people don't fight that hard to keep a friend. they fight to keep a free seat",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-07-2",
+      "date": "2026-12-07",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "real money talk happens at small tables. the dude telling the whole room how to get rich is selling seats, not playing. watch what people do with their own chips",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-07-3",
+      "date": "2026-12-07",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "my uncle never had a dime but he taught me the most about money. watched him lose every hand trying to look like he was winning. some family teaches you what not to bet",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-07-4",
+      "date": "2026-12-07",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "keep your circle small enough to count the chairs. every extra seat at your table is one more person who gets a look at your cards",
+      "status": "queued"
     }
   ]
 }
