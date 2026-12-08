@@ -2074,6 +2074,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 458905351,
       "tiktok_roll": 31
+    },
+    {
+      "id": "2026-12-08-1",
+      "date": "2026-12-08",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "she said i was too much and not enough in the same argument. i didn't know you could bust and fold on the same hand but here i am, making history at the losing table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-08-2",
+      "date": "2026-12-08",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "my job swapped bonuses for a pizza party. one slice each. even a rigged table at least lets you see the cards before it takes everything you brought",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-08-3",
+      "date": "2026-12-08",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "my parents still tell people i'm \"figuring it out.\" it's been ten years. i'm not a phase anymore, i'm the hand they won't fold because they already paid the buy-in",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-08-4",
+      "date": "2026-12-08",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "i'm not broke, i'm on a very long cold streak with great posture. my savings account just shows up every month to watch me lose like it bought a ticket",
+      "status": "queued"
     }
   ]
 }
