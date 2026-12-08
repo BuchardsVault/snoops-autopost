@@ -2095,7 +2095,13 @@
       "slot": 2,
       "vibe": "dark humor",
       "text": "my job swapped bonuses for a pizza party. one slice each. even a rigged table at least lets you see the cards before it takes everything you brought",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2130392695160135950",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2130392695160135950",
+      "posted_at": "2026-12-08T12:02:53-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-08-2.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-08-3",
