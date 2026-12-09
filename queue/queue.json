@@ -2123,7 +2123,13 @@
       "slot": 4,
       "vibe": "dark humor",
       "text": "i'm not broke, i'm on a very long cold streak with great posture. my savings account just shows up every month to watch me lose like it bought a ticket",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2130528294017654959",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2130528294017654959",
+      "posted_at": "2026-12-08T21:01:43-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-08-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
