@@ -2138,6 +2138,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 460386820,
       "tiktok_roll": 32
+    },
+    {
+      "id": "2026-12-09-1",
+      "date": "2026-12-09",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "\"i'm not ready for anything serious\" then they went all in with somebody else two weeks later. they weren't unsure, you were the side bet. respect yourself enough to cash out",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-09-2",
+      "date": "2026-12-09",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "the job will call you family right up until the numbers get tight. then you learn you were just a chip they could push across the table. stack your own, quietly",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-09-3",
+      "date": "2026-12-09",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "half of us are still playing the hand our parents dealt at the kitchen table. learn the game they taught you, then figure out which rules were just their losses talking",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-09-4",
+      "date": "2026-12-09",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "watch who goes quiet when your name comes up at a table you're not sitting at. silence is a bet too. it tells you exactly which side they put their chips on",
+      "status": "queued"
     }
   ]
 }
