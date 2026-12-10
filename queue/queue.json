@@ -2202,6 +2202,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 461944118,
       "tiktok_roll": 33
+    },
+    {
+      "id": "2026-12-10-1",
+      "date": "2026-12-10",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "if they only show up when you're winning, that's not a partner, that's a spectator. stay steady either way and let the room clear itself out",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-10-2",
+      "date": "2026-12-10",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "a bad week at work is just a bad hand. don't flip the table, don't chase it. play the next one clean and let them wonder why you never flinch",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-10-3",
+      "date": "2026-12-10",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my family was never going to hand me the closure i wanted. so i stopped waiting at that table. you can love them and still quietly stop playing their game",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-10-4",
+      "date": "2026-12-10",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "the win isn't the paycheck. it's the month you got mad and still didn't touch the savings. discipline is the one edge nobody can take off your stack",
+      "status": "queued"
     }
   ]
 }
