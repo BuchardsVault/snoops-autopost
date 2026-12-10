@@ -2187,7 +2187,13 @@
       "slot": 4,
       "vibe": "street wisdom",
       "text": "watch who goes quiet when your name comes up at a table you're not sitting at. silence is a bet too. it tells you exactly which side they put their chips on",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2130890945663222258",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2130890945663222258",
+      "posted_at": "2026-12-09T21:02:46-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-09-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
