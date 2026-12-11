@@ -2266,6 +2266,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 463490266,
       "tiktok_roll": 34
+    },
+    {
+      "id": "2026-12-11-1",
+      "date": "2026-12-11",
+      "slot": 1,
+      "vibe": "gambler",
+      "text": "i don't do maybes. if you're in, push your whole stack in with me. if not, cash out now and let somebody who actually wants to play take your seat",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-11-2",
+      "date": "2026-12-11",
+      "slot": 2,
+      "vibe": "gambler",
+      "text": "a job that pays you just enough to stay is the house edge in a lanyard. the table was built so you never leave. know the odds and plan your cash out",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-11-3",
+      "date": "2026-12-11",
+      "slot": 3,
+      "vibe": "gambler",
+      "text": "my family bet i'd never make it out. i kept their doubt as a chip and doubled down every year. now they swear they were on my side of the table the whole time",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-11-4",
+      "date": "2026-12-11",
+      "slot": 4,
+      "vibe": "gambler",
+      "text": "scared money don't win hands. tell them how you feel before the dealer flips the last card. folding quiet is still losing, you just never see what you were holding",
+      "status": "queued"
     }
   ]
 }
