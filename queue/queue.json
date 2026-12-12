@@ -2330,6 +2330,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 464896584,
       "tiktok_roll": 35
+    },
+    {
+      "id": "2026-12-12-1",
+      "date": "2026-12-12",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "we spend so long trying to read the other person's cards that we forget they're just as scared of what we're holding. most love doesn't lose, it just ends with two good hands nobody ever showed",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-12-2",
+      "date": "2026-12-12",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "a paycheck is just your hours sold at a fixed rate. i stopped asking if the money was enough and started asking if those hours were worth the bet. the answer changed what i was willing to sit through",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-12-3",
+      "date": "2026-12-12",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "nobody in my family said i love you out loud. they said it in rides to the airport, a plate left warm in the oven, a few chips slid my way when i was down. took me years to learn how to read that table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-12-4",
+      "date": "2026-12-12",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "the odds of meeting anybody at all are so small. every stranger is somebody's whole reason for sitting down at the table. strange that we still treat people like there's always another hand coming",
+      "status": "queued"
     }
   ]
 }
