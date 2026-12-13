@@ -2379,7 +2379,13 @@
       "slot": 4,
       "vibe": "calm philosophical",
       "text": "the odds of meeting anybody at all are so small. every stranger is somebody's whole reason for sitting down at the table. strange that we still treat people like there's always another hand coming",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2131978174359539873",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2131978174359539873",
+      "posted_at": "2026-12-12T21:03:01-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-12-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
