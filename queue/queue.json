@@ -2394,6 +2394,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 465939681,
       "tiktok_roll": 36
+    },
+    {
+      "id": "2026-12-13-1",
+      "date": "2026-12-13",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "my ex is out here telling people i was a bad bet. ma'am you went all in on a guy with a cracked phone and a bed frame from a parking lot. you saw the cards before you pushed the chips",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-13-2",
+      "date": "2026-12-13",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "my performance review said i \"meet expectations.\" five years at this table and the best hand i've ever pulled is \"didn't lose the whole stack.\" framed it anyway",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-13-3",
+      "date": "2026-12-13",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "my dad's only advice was never show your hand. that's why nobody in this family has said a feeling out loud since 2004 and we all just nod at the turkey like it's the dealer",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-13-4",
+      "date": "2026-12-13",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "asked the universe for a sign and it dealt me a \"we need to talk\" text, a flat tire, and a parking ticket in the same hour. not even mad, that's the most attention anyone's paid me all year",
+      "status": "queued"
     }
   ]
 }
