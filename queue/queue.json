@@ -2458,6 +2458,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 467166193,
       "tiktok_roll": 37
+    },
+    {
+      "id": "2026-12-14-1",
+      "date": "2026-12-14",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "when someone starts treating you like an option, you don't need a speech. quietly stop putting chips on them. the ones who notice were paying attention. the rest never were",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-14-2",
+      "date": "2026-12-14",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "payday is not a reason to celebrate and a slow month is not a reason to panic. same routine either way. the house can't rattle somebody who plays the same calm hand every night",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-14-3",
+      "date": "2026-12-14",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my family still argues about the same hand from twenty years ago. i was there, i lost chips too. i just don't replay it anymore. the past is a closed table and i'm not sitting at it",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-14-4",
+      "date": "2026-12-14",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "you don't always get to pick your cards, but you always get to pick your pace. slow down. the one in a rush to win it all back is the one the table is waiting on",
+      "status": "queued"
     }
   ]
 }
