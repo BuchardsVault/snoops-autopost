@@ -2522,6 +2522,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 468951753,
       "tiktok_roll": 38
+    },
+    {
+      "id": "2026-12-15-1",
+      "date": "2026-12-15",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "if they only text you after somebody else let them down, you're not the one. you're the comeback table. know the difference before you hand over another night",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "when the new guy at work gets friendly too fast, let him talk. people in a rush to learn your routine usually want your seat at the table, not your company",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-15-3",
+      "date": "2026-12-15",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "some family only remember your number when they need a co-signer. love them anyway, but never sign your name to a bet for somebody who never covered one of yours",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-15-4",
+      "date": "2026-12-15",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "real ones tell you when you're playing bad. fake ones clap while you lose. keep the friend who'll say fold, even on the nights you hate them for it",
+      "status": "queued"
     }
   ]
 }
