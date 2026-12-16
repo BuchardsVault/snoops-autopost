@@ -2586,6 +2586,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 470657803,
       "tiktok_roll": 39
+    },
+    {
+      "id": "2026-12-16-1",
+      "date": "2026-12-16",
+      "slot": 1,
+      "vibe": "gambler",
+      "text": "i don't do talking stages. i'll push every chip i got on you, but i'm not sitting at a table where you keep checking your phone for a better game",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-16-2",
+      "date": "2026-12-16",
+      "slot": 2,
+      "vibe": "gambler",
+      "text": "everybody at my job is playing not to lose. head down, protect the little stack. i'd rather bet on myself and bust than spend 30 years folding every good hand i was dealt",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-16-3",
+      "date": "2026-12-16",
+      "slot": 3,
+      "vibe": "gambler",
+      "text": "my mom went all in on me before i had a single thing to show for it. no odds, no guarantees, just a kid and a feeling. least i can do is make that the best call she ever made",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-16-4",
+      "date": "2026-12-16",
+      "slot": 4,
+      "vibe": "gambler",
+      "text": "scariest thing you'll ever do is go all in on somebody with your eyes open. second scariest is folding a good hand because the last dealer cheated you",
+      "status": "queued"
     }
   ]
 }
