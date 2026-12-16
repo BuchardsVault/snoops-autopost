@@ -2593,7 +2593,13 @@
       "slot": 1,
       "vibe": "gambler",
       "text": "i don't do talking stages. i'll push every chip i got on you, but i'm not sitting at a table where you keep checking your phone for a better game",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2133231402074177615",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2133231402074177615",
+      "posted_at": "2026-12-16T08:02:54-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-16-1.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-16-2",
