@@ -2650,6 +2650,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 472341449,
       "tiktok_roll": 40
+    },
+    {
+      "id": "2026-12-17-1",
+      "date": "2026-12-17",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "i'm so unlucky in love the dealer started handing me a pamphlet. three exes, three new couples, three wedding invites. i'm not a partner, i'm the warm-up round",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-17-2",
+      "date": "2026-12-17",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "my boss called me the backbone of the team, then gave the promotion to the loudest guy in meetings. at this table the chips don't go to the best hand, they go to whoever's yelling",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-17-3",
+      "date": "2026-12-17",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "every holiday my mom asks when i'm getting married like she still has money riding on it. lady the odds were bad in 2019. at this point you're just tipping the dealer",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-17-4",
+      "date": "2026-12-17",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "i've been \"about to turn it around\" for six straight years. at this point the comeback isn't a plan, it's a personality. the table doesn't even ask what i'm having anymore",
+      "status": "queued"
     }
   ]
 }
