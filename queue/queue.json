@@ -2721,7 +2721,13 @@
       "slot": 1,
       "vibe": "calm philosophical",
       "text": "nobody falls for the safe bet. we fall for the one we can't quite read, then spend years trying to work out the odds on something that was never meant to be calculated",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2133956205588381801",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2133956205588381801",
+      "posted_at": "2026-12-18T08:03:01-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-18-1.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-18-2",
