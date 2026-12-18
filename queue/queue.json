@@ -2663,7 +2663,9 @@
       "posted_at": "2026-12-17T12:02:58-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-17-1.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 474002269,
+      "tiktok_roll": 41
     },
     {
       "id": "2026-12-17-2",
@@ -2677,7 +2679,9 @@
       "posted_at": "2026-12-17T12:28:41-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-17-2.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 474002269,
+      "tiktok_roll": 41
     },
     {
       "id": "2026-12-17-3",
@@ -2691,7 +2695,9 @@
       "posted_at": "2026-12-17T17:02:53-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-17-3.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 474002269,
+      "tiktok_roll": 41
     },
     {
       "id": "2026-12-17-4",
@@ -2705,7 +2711,9 @@
       "posted_at": "2026-12-17T21:03:11-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-17-4.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 474002269,
+      "tiktok_roll": 41
     }
   ]
 }
