@@ -2714,6 +2714,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 474002269,
       "tiktok_roll": 41
+    },
+    {
+      "id": "2026-12-18-1",
+      "date": "2026-12-18",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "nobody falls for the safe bet. we fall for the one we can't quite read, then spend years trying to work out the odds on something that was never meant to be calculated",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-18-2",
+      "date": "2026-12-18",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "money comes and goes like chips across a table. the ones who last aren't the ones with the biggest stack, they're the ones who stopped measuring their worth by it",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-18-3",
+      "date": "2026-12-18",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "every family is the same deck shuffled over and over. same cards, new order. somewhere in your hand is something that's been dealt down for a hundred years and never once lost its value",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-18-4",
+      "date": "2026-12-18",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "think about how many spins it took for you to be here. a missed bus, a late train, a stranger who said yes. whatever you're going through, you're already the long shot that hit",
+      "status": "queued"
     }
   ]
 }
