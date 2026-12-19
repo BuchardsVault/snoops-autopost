@@ -2778,6 +2778,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 475545622,
       "tiktok_roll": 42
+    },
+    {
+      "id": "2026-12-19-1",
+      "date": "2026-12-19",
+      "slot": 1,
+      "vibe": "gambler",
+      "text": "if you're gonna love me, love me like it's the last hand of the night. no side tables, no \"let's see where it goes.\" i didn't come this far to play for pocket change",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-19-2",
+      "date": "2026-12-19",
+      "slot": 2,
+      "vibe": "gambler",
+      "text": "they told me take the safe job and wait 30 years for the pension. i looked at a table full of people playing scared and decided to double down on my own hand instead",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-19-3",
+      "date": "2026-12-19",
+      "slot": 3,
+      "vibe": "gambler",
+      "text": "my grandpa crossed an ocean with one suitcase and no plan b. every time i'm scared to make a move i remember i come from people who went all in on nothing and still won",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-19-4",
+      "date": "2026-12-19",
+      "slot": 4,
+      "vibe": "gambler",
+      "text": "y'all scared to text first like it costs chips. i make the first move every time. worst they can do is fold, and i've watched people fold on way better hands than mine",
+      "status": "queued"
     }
   ]
 }
