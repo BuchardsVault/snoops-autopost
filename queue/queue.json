@@ -2763,7 +2763,13 @@
       "slot": 4,
       "vibe": "calm philosophical",
       "text": "think about how many spins it took for you to be here. a missed bus, a late train, a stranger who said yes. whatever you're going through, you're already the long shot that hit",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2134152552690172106",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2134152552690172106",
+      "posted_at": "2026-12-18T21:03:13-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-18-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
