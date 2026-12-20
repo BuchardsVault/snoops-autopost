@@ -2849,7 +2849,13 @@
       "slot": 1,
       "vibe": "calm philosophical",
       "text": "sometimes the right person shows up at the wrong time and all you can do is fold gracefully. not every good hand is meant to be played tonight",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2134680959991656860",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2134680959991656860",
+      "posted_at": "2026-12-20T08:02:55-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-20-1.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-20-2",
