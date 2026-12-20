@@ -2842,6 +2842,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 476683759,
       "tiktok_roll": 43
+    },
+    {
+      "id": "2026-12-20-1",
+      "date": "2026-12-20",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "sometimes the right person shows up at the wrong time and all you can do is fold gracefully. not every good hand is meant to be played tonight",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-20-2",
+      "date": "2026-12-20",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "so much of life is just waiting at the table. the job you wanted, the raise, the call back. the hard part isn't the bet, it's sitting still long enough to see how it lands",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-20-3",
+      "date": "2026-12-20",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "you don't get to pick the table you're born at. you only get to decide what kind of player you are while you're sitting there, and what you leave behind when you get up",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-20-4",
+      "date": "2026-12-20",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "funny how the people who changed everything were never part of the plan. nobody bets on the stranger. the stranger just sits down next to you one day and the whole game changes",
+      "status": "queued"
     }
   ]
 }
