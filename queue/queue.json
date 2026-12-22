@@ -2955,7 +2955,13 @@
       "slot": 4,
       "vibe": "calm philosophical",
       "text": "the wheel doesn't remember your last spin. you're the only one still carrying it. every morning is new odds and most of us show up still playing yesterday",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2135239755654930646",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2135239755654930646",
+      "posted_at": "2026-12-21T21:03:23-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-21-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
