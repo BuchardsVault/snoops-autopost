@@ -2970,6 +2970,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 479887200,
       "tiktok_roll": 45
+    },
+    {
+      "id": "2026-12-22-1",
+      "date": "2026-12-22",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "loving someone doesn't mean you get to see their cards. you play yours honest and let them decide what to do with theirs. the rest was never in your hand",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-22-2",
+      "date": "2026-12-22",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "the market dipped, the bonus got cut, the group chat is panicking. none of that is my hand. i check my stack once a week and go back to work. worry never paid out once",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-22-3",
+      "date": "2026-12-22",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my dad never said he was proud of me. took me years to see he was playing the cards his own father dealt him. i don't need the words to keep my seat at the table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-22-4",
+      "date": "2026-12-22",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "the clock at the table doesn't care how you feel, it moves either way. so i stopped waiting to feel ready and started showing up on the days i least wanted to",
+      "status": "queued"
     }
   ]
 }
