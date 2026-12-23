@@ -3034,6 +3034,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 481835503,
       "tiktok_roll": 46
+    },
+    {
+      "id": "2026-12-23-1",
+      "date": "2026-12-23",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "i bought my situationship a christmas gift before we ever defined it. turns out we were nothing. so i basically put 40 bucks and a candle on a horse that was never in the race",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-23-2",
+      "date": "2026-12-23",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "work secret santa: put in 25 dollars, got back a keychain. most honest odds this job has ever given me. you put in more than you take out and smile for the company photo",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-23-3",
+      "date": "2026-12-23",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "christmas at my parents' is the only table where i lose hands i never even played. came for the ham, left down two arguments and somehow responsible for my cousin's divorce",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-23-4",
+      "date": "2026-12-23",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "my new year's plan is to finally get my money right. said that last year too. at this point my budget is just a bet i place every january and lose by valentine's day",
+      "status": "queued"
     }
   ]
 }
