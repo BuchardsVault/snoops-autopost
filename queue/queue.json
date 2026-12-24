@@ -3047,7 +3047,9 @@
       "posted_at": "2026-12-23T08:03:07-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-23-1.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 483749605,
+      "tiktok_roll": 47
     },
     {
       "id": "2026-12-23-2",
@@ -3061,7 +3063,9 @@
       "posted_at": "2026-12-23T12:03:03-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-23-2.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 483749605,
+      "tiktok_roll": 47
     },
     {
       "id": "2026-12-23-3",
@@ -3075,7 +3079,9 @@
       "posted_at": "2026-12-23T17:03:10-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-23-3.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 483749605,
+      "tiktok_roll": 47
     },
     {
       "id": "2026-12-23-4",
@@ -3089,7 +3095,41 @@
       "posted_at": "2026-12-23T21:02:58-08:00",
       "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-23-4.jpg",
       "ig_status": "pending",
-      "tiktok_status": "pending"
+      "tiktok_status": "scheduled",
+      "tiktok_metricool_id": 483749605,
+      "tiktok_roll": 47
+    },
+    {
+      "id": "2026-12-24-1",
+      "date": "2026-12-24",
+      "slot": 1,
+      "vibe": "gambler",
+      "text": "said yes to a date with somebody i never would've swiped on. long shots pay the most. my best relationship came from a bet the whole group chat called dumb",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-24-2",
+      "date": "2026-12-24",
+      "slot": 2,
+      "vibe": "gambler",
+      "text": "took the job that scared me over the one that felt safe. safe had better odds, scary had the bigger pot. sometimes you play the hand that makes your palms sweat",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-24-3",
+      "date": "2026-12-24",
+      "slot": 3,
+      "vibe": "gambler",
+      "text": "my dad bet the whole family on a business everybody said would fail. we ate cereal for dinner for a year. now he owns the building. that's where i get it from",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-24-4",
+      "date": "2026-12-24",
+      "slot": 4,
+      "vibe": "gambler",
+      "text": "the odds were never in my favor. i played the hand anyway. that's the whole story of how i got here, and honestly i'd sit back down at that same table tomorrow",
+      "status": "queued"
     }
   ]
 }
