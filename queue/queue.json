@@ -3147,7 +3147,13 @@
       "slot": 4,
       "vibe": "gambler",
       "text": "the odds were never in my favor. i played the hand anyway. that's the whole story of how i got here, and honestly i'd sit back down at that same table tomorrow",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2136326869700297207",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2136326869700297207",
+      "posted_at": "2026-12-24T21:03:11-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-24-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
