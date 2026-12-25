@@ -3133,7 +3133,13 @@
       "slot": 3,
       "vibe": "gambler",
       "text": "my dad bet the whole family on a business everybody said would fail. we ate cereal for dinner for a year. now he owns the building. that's where i get it from",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2136266458866778122",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2136266458866778122",
+      "posted_at": "2026-12-24T17:03:08-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-24-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-24-4",
