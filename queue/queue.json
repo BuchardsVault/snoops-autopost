@@ -3162,6 +3162,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 485216131,
       "tiktok_roll": 48
+    },
+    {
+      "id": "2026-12-25-1",
+      "date": "2026-12-25",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "maybe the right person isn't the one you were sure about. maybe it's the one who stayed at the table after you showed them your worst hand",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-25-2",
+      "date": "2026-12-25",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "the money you make this year is just chips. the habits you build while making it are the stack that's still there when the luck runs out",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-25-3",
+      "date": "2026-12-25",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "kids open presents like it's pure luck what's inside. the adults know somebody spent all year quietly stacking the odds so one morning would feel like a win. that's what parents do",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-25-4",
+      "date": "2026-12-25",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "the older i get the less i want the jackpot and the more i want the quiet nights. peace is the only win the house can't take back",
+      "status": "queued"
     }
   ]
 }
