@@ -3226,6 +3226,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 486415924,
       "tiktok_roll": 49
+    },
+    {
+      "id": "2026-12-26-1",
+      "date": "2026-12-26",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "if they keep score in the relationship, they were never your partner. they were the house. real love don't track who owes what, it just keeps dealing you back in",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-26-2",
+      "date": "2026-12-26",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "stop showing your hand at work. told one coworker about my raise and two weeks later he was having lunch with my manager. keep your chips quiet and let the results talk",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-26-3",
+      "date": "2026-12-26",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "my older cousin told me family is first to borrow and last to pay back. i still lend. i just never bring more to that table than i'm ready to walk away from",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-26-4",
+      "date": "2026-12-26",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "the snake is never the one who hates you out loud. it's the one clapping the loudest at your table, asking a little too much about what you're holding",
+      "status": "queued"
     }
   ]
 }
