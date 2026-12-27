@@ -3290,6 +3290,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 487787673,
       "tiktok_roll": 50
+    },
+    {
+      "id": "2026-12-27-1",
+      "date": "2026-12-27",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "i'm not checking her phone. if she's playing another table, it'll show in the cards eventually. i'd rather lose a hand clean than win one by turning into somebody i don't respect",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-27-2",
+      "date": "2026-12-27",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "everybody's about to go all in on new year promises. i'm keeping it boring: same budget, same alarm, same effort. resolutions are a bluff. habits are the stack",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-27-3",
+      "date": "2026-12-27",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my mom still worries out loud about every move i make. i don't argue anymore, i just keep showing up steady. you don't win that hand with words, you win it with years",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-27-4",
+      "date": "2026-12-27",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "the guy i trained got the promotion. i shook his hand and meant it. bitterness is a bet that only costs the one who places it",
+      "status": "queued"
     }
   ]
 }
