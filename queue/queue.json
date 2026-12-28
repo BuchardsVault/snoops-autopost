@@ -3354,6 +3354,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 489407015,
       "tiktok_roll": 51
+    },
+    {
+      "id": "2026-12-28-1",
+      "date": "2026-12-28",
+      "slot": 1,
+      "vibe": "dark humor",
+      "text": "my ex blocked me everywhere except spotify. watching her playlists go from heartbreak to happy is like checking the odds on a hand i already folded. she's up big and i'm still standing at the rail",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-28-2",
+      "date": "2026-12-28",
+      "slot": 2,
+      "vibe": "dark humor",
+      "text": "i check my 401k like a guy peeking at his last chip under the cup. still there. still tiny. somehow losing value while i stare right at it",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-28-3",
+      "date": "2026-12-28",
+      "slot": 3,
+      "vibe": "dark humor",
+      "text": "my grandma plays bingo three nights a week and still asks when i'm gonna stop gambling with my life. ma'am you've got 14 cards in front of you and a lucky troll doll",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-28-4",
+      "date": "2026-12-28",
+      "slot": 4,
+      "vibe": "dark humor",
+      "text": "i keep giving people second chances like dealing is my job. shuffle, deal, get burned, shuffle again. at least the casino pays its dealers",
+      "status": "queued"
     }
   ]
 }
