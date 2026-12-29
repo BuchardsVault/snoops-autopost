@@ -3418,6 +3418,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 491521678,
       "tiktok_roll": 52
+    },
+    {
+      "id": "2026-12-29-1",
+      "date": "2026-12-29",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "she stopped texting back and i didn't double down. you can't force a hand somebody already folded. i cashed out my peace and walked away from the table quiet",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-29-2",
+      "date": "2026-12-29",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "my boss took credit for my idea in the meeting. no scene, no speech. i wrote it down, kept working, and stopped showing my cards early. you learn who's at the table by how they play your hand",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-29-3",
+      "date": "2026-12-29",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my brother and i haven't talked in two years. i can't control if he picks up. i can control that my number never changes. some bets you just leave on the table",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-29-4",
+      "date": "2026-12-29",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "lost money this year on something i was sure about. i'm not chasing it. you don't win back a bad bet by placing a bigger one. you win it back by never making it twice",
+      "status": "queued"
     }
   ]
 }
