@@ -3482,6 +3482,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 493569341,
       "tiktok_roll": 53
+    },
+    {
+      "id": "2026-12-30-1",
+      "date": "2026-12-30",
+      "slot": 1,
+      "vibe": "calm philosophical",
+      "text": "i've stopped asking why it didn't work out with some people. you can play every hand right and the river still doesn't care.",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-30-2",
+      "date": "2026-12-30",
+      "slot": 2,
+      "vibe": "calm philosophical",
+      "text": "you can do the work right and still get passed over. it's not a verdict on you. it's just where the ball landed this spin.",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-30-3",
+      "date": "2026-12-30",
+      "slot": 3,
+      "vibe": "calm philosophical",
+      "text": "my grandparents argued about everything except whether to stay. maybe that's the whole bet. pick someone and stop counting the odds every night.",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-30-4",
+      "date": "2026-12-30",
+      "slot": 4,
+      "vibe": "calm philosophical",
+      "text": "i used to think being rich meant hitting the big win. now i think it means never needing one.",
+      "status": "queued"
     }
   ]
 }
