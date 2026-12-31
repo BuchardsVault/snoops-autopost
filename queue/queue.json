@@ -3517,7 +3517,13 @@
       "slot": 3,
       "vibe": "calm philosophical",
       "text": "my grandparents argued about everything except whether to stay. maybe that's the whole bet. pick someone and stop counting the odds every night.",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2138440871884591135",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2138440871884591135",
+      "posted_at": "2026-12-30T17:03:28-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-30-3.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2026-12-30-4",
