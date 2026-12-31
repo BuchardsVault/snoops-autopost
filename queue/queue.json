@@ -3546,6 +3546,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 495623651,
       "tiktok_roll": 54
+    },
+    {
+      "id": "2026-12-31-1",
+      "date": "2026-12-31",
+      "slot": 1,
+      "vibe": "street wisdom",
+      "text": "sorry with no change is just them buying back in with the same chips. they already showed you how they play. you don't owe anybody a new seat at your table for saying the right words",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-31-2",
+      "date": "2026-12-31",
+      "slot": 2,
+      "vibe": "street wisdom",
+      "text": "everybody takes a cut of your check before you touch it. taxes, the landlord, the phone company. be the one seat at that table that pays you too. save something every time, even if it's small",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-31-3",
+      "date": "2026-12-31",
+      "slot": 3,
+      "vibe": "street wisdom",
+      "text": "my pops told me never let family see you sweating at the table. they'll pray for you on sunday and talk about you on monday. half of that was his pride. the other half kept me safe",
+      "status": "queued"
+    },
+    {
+      "id": "2026-12-31-4",
+      "date": "2026-12-31",
+      "slot": 4,
+      "vibe": "street wisdom",
+      "text": "the friend who never asks how you're doing but always asks what you're making ain't checking on you. he's checking the size of your stack",
+      "status": "queued"
     }
   ]
 }
