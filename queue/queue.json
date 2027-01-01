@@ -3595,7 +3595,13 @@
       "slot": 4,
       "vibe": "street wisdom",
       "text": "the friend who never asks how you're doing but always asks what you're making ain't checking on you. he's checking the size of your stack",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2138863583819595862",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2138863583819595862",
+      "posted_at": "2026-12-31T21:03:11-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2026-12-31-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
