@@ -3631,7 +3631,13 @@
       "slot": 2,
       "vibe": "gambler",
       "text": "asking for the raise is the cheapest bet you'll ever make. worst case the dealer says no and you find out exactly what that table thinks you're worth. then you go find a better table",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2139090078928380082",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2139090078928380082",
+      "posted_at": "2027-01-01T12:03:11-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2027-01-01-2.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     },
     {
       "id": "2027-01-01-3",
