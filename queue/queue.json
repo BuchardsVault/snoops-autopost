@@ -3674,6 +3674,38 @@
       "tiktok_status": "scheduled",
       "tiktok_metricool_id": 498979219,
       "tiktok_roll": 56
+    },
+    {
+      "id": "2027-01-02-1",
+      "date": "2027-01-02",
+      "slot": 1,
+      "vibe": "stoic",
+      "text": "the argument wasn't worth winning. i said my piece once, calm, and let it sit. a partner you have to beat every hand isn't a partner, that's an opponent",
+      "status": "queued"
+    },
+    {
+      "id": "2027-01-02-2",
+      "date": "2027-01-02",
+      "slot": 2,
+      "vibe": "stoic",
+      "text": "the work nobody claps for is the work that pays. early mornings, quiet reps, no audience. you don't need anybody betting on you to keep stacking chips",
+      "status": "queued"
+    },
+    {
+      "id": "2027-01-02-3",
+      "date": "2027-01-02",
+      "slot": 3,
+      "vibe": "stoic",
+      "text": "my grandma used to say a calm hand feeds the house. took me thirty years to get it. the loudest one at the family table is rarely holding anything",
+      "status": "queued"
+    },
+    {
+      "id": "2027-01-02-4",
+      "date": "2027-01-02",
+      "slot": 4,
+      "vibe": "stoic",
+      "text": "i set my limit before i sit down, not after i'm already down. same with money, same with people, same with my temper. draw your line while you're still calm",
+      "status": "queued"
     }
   ]
 }
