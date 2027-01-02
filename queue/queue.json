@@ -3659,7 +3659,13 @@
       "slot": 4,
       "vibe": "gambler",
       "text": "new year, new table. cash out whatever's been costing you more than it pays you back, then double down on the thing you keep saying you'll start",
-      "status": "queued"
+      "status": "posted_x",
+      "tweet_id": "2139225929763164289",
+      "tweet_url": "https://x.com/SnoopsRoulette/status/2139225929763164289",
+      "posted_at": "2027-01-01T21:03:01-08:00",
+      "image_url": "https://buchardsvault.github.io/snoops-autopost/cards/2027-01-01-4.jpg",
+      "ig_status": "pending",
+      "tiktok_status": "pending"
     }
   ]
 }
